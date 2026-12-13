@@ -1050,7 +1050,6 @@ PRODUCT_PACKAGES += \
     lib_iir \
     lib_speech_enh \
     libaal_cust \
-    libaal_key \
     libaal_mtk \
     libaibld \
     libaipe_bokeh \
@@ -1117,7 +1116,6 @@ PRODUCT_PACKAGES += \
     libcodec2_mtk_c2store \
     libcodec2_mtk_vdec \
     libcodec2_mtk_venc \
-    libcodec2_vpp_mi_plugin \
     libcodec2_vpp_qt_plugin \
     libcodec2_vpp_rs_plugin \
     libcomposer_ext \
