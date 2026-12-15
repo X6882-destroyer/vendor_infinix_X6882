@@ -2387,3 +2387,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_s5kjn1ext2_mipi_raw_IdxMgr_so \
     vendor_lib64_s5kjn1ext2_mipi_raw_tuning_so \
     vendor_lib64_mtkcam_libmtkcam_streaminfo_plugin-p1stt_so
+
+# Mali r54p1 user library
+PRODUCT_COPY_FILES += \
+    vendor/infinix/X6882/proprietary/vendor/lib64/libmtk_mali_user.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtk_mali_user.so
